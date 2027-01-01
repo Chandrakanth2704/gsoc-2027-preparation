@@ -13,3 +13,6 @@ My goal is to participate in Google Summer of Code 2027.
 - Python
 - AI
 - Data Science
+
+## Git Practice
+I am learning how to contribute to open-source projects.
